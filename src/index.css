@@ -1,0 +1,123 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f6f8;
+}
+
+.app {
+  display: flex;
+  min-height: 100vh;
+}
+
+.sidebar {
+  width: 240px;
+  background: #0b2c57;
+  color: white;
+  padding: 20px;
+}
+
+.logo {
+  margin-bottom: 20px;
+}
+
+.sidebar a {
+  display: block;
+  margin: 10px 0;
+  cursor: pointer;
+}
+
+.nav-section {
+  margin-top: 20px;
+  font-size: 12px;
+  opacity: 0.7;
+}
+
+.main-layout {
+  flex: 1;
+  padding: 16px;
+}
+
+.page-container {
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+}
+
+.tabs {
+  margin-bottom: 10px;
+}
+
+.tabs button {
+  padding: 8px 16px;
+  margin-right: 10px;
+}
+
+.tabs .active {
+  background: black;
+  color: white;
+}
+
+.secondary .active {
+  background: #0b2c57;
+}
+
+.search-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1.5fr auto;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.search-btn {
+  background: black;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+}
+
+.route-strip {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 12px;
+  margin-bottom: 16px;
+}
+
+.fare-banner {
+  display: flex;
+  justify-content: space-between;
+  background: linear-gradient(90deg, #0b2c57, #1b4ea1);
+  color: white;
+  padding: 16px;
+  border-radius: 10px;
+  margin-bottom: 16px;
+}
+
+.flight-list {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.flight-card {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 12px;
+}
+
+.flight-time {
+  display: flex;
+  justify-content: space-between;
+}
+
+.rules {
+  display: flex;
+  gap: 10px;
+  font-size: 12px;
+  opacity: 0.7;
+}
